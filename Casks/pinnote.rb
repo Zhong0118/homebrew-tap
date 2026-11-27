@@ -1,13 +1,14 @@
 cask "pinnote" do
-  version "1.3.8"
-  sha256 "99199fd9c8f8a9721e6438cee342f706e8f5280d3614089c6ba3bbe6d8a876f7"
+  version "1.4.0"
+  sha256 "4f134c5f6df2dba468d83782dd81d95ee779c197099afc7bccf4fefecc5ffca7"
 
-  url "https://github.com/Zhong0118/PinNote/releases/download/v#{version}/PinNote_#{version}_universal.dmg"
-  name "PinNote"
+  url "https://github.com/Zhong0118/PinNote/releases/download/v#{version}/InkPin_#{version}_universal.dmg"
+  name "InkPin"
+  name "驻墨"
   desc "Desktop Markdown sticky notes with screen-edge docking"
   homepage "https://zhong0118.github.io/PinNote/"
 
   auto_updates true
 
-  app "PinNote.app"
+  app "InkPin.app"
 end
